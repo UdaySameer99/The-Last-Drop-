@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/AmbientEmbers.tsx","./src/components/DropStage.tsx","./src/components/ShareModal.tsx","./src/components/SupportModal.tsx","./src/config/campaign.ts","./src/utils/shareCard.ts"],"version":"5.9.3"}
